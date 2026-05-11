@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
-import { ArrowUpRight, Github } from "lucide-react";
+import { Link } from "react-router-dom";
+import { ArrowUpRight, Github, ArrowRight } from "lucide-react";
 import { projects } from "../data/mock";
 
 const ProjectCard = ({ project, index }) => {
@@ -86,17 +87,27 @@ const ProjectCard = ({ project, index }) => {
                 </span>
               ))}
             </div>
-            <a
-              href={project.github}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 text-sm font-medium text-white hover:text-cyan-400 transition-colors duration-200"
-              data-testid={`project-github-${project.id}`}
-            >
-              <Github className="h-4 w-4" />
-              View on GitHub
-              <ArrowUpRight className="h-3.5 w-3.5" />
-            </a>
+            <div className="flex items-center gap-5">
+              <Link
+                to={`/projects/${project.id}`}
+                className="inline-flex items-center gap-1.5 text-sm font-medium text-white hover:text-cyan-400 transition-colors duration-200"
+                data-testid={`project-case-study-${project.id}`}
+              >
+                Read case study
+                <ArrowRight className="h-3.5 w-3.5" />
+              </Link>
+              <a
+                href={project.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-sm font-medium text-neutral-400 hover:text-white transition-colors duration-200"
+                data-testid={`project-github-${project.id}`}
+              >
+                <Github className="h-4 w-4" />
+                GitHub
+                <ArrowUpRight className="h-3.5 w-3.5" />
+              </a>
+            </div>
           </div>
         </div>
       </div>

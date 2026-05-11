@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { useLocation } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, ArrowUpRight } from "lucide-react";
 import { navItems, profile } from "../data/mock";
@@ -6,12 +7,17 @@ import { navItems, profile } from "../data/mock";
 export const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const { pathname } = useLocation();
+  const onHome = pathname === "/";
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 16);
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
+
+  // When not on home, anchor links should navigate to "/#section"
+  const hrefFor = (anchor) => (onHome ? anchor : `/${anchor}`);
 
   return (
     <motion.header
@@ -45,7 +51,7 @@ export const Navbar = () => {
           {navItems.map((item) => (
             <li key={item.href}>
               <a
-                href={item.href}
+                href={hrefFor(item.href)}
                 className="px-3 py-2 text-sm text-neutral-400 hover:text-white transition-colors duration-200"
                 data-testid={`nav-link-${item.label.toLowerCase()}`}
               >
@@ -90,7 +96,7 @@ export const Navbar = () => {
               {navItems.map((item) => (
                 <a
                   key={item.href}
-                  href={item.href}
+                  href={hrefFor(item.href)}
                   onClick={() => setOpen(false)}
                   className="py-2 text-base text-neutral-300 hover:text-white"
                   data-testid={`mobile-nav-link-${item.label.toLowerCase()}`}

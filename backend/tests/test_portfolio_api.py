@@ -185,3 +185,29 @@ class TestStatic:
         assert r.status_code == 200, f"Resume not served. status={r.status_code}"
         # PDF magic
         assert r.content[:4] == b"%PDF", "Returned file is not a PDF"
+
+    def test_og_image_served(self, session):
+        # Iteration 2: OG image 1200x630
+        r = session.get(f"{BASE_URL}/og-image.png", timeout=20)
+        assert r.status_code == 200, f"OG image not served. status={r.status_code}"
+        ctype = r.headers.get("content-type", "")
+        assert "image/png" in ctype, f"Wrong content-type: {ctype}"
+        # PNG magic bytes
+        assert r.content[:8] == b"\x89PNG\r\n\x1a\n", "Not a valid PNG"
+
+
+# -------- SEO meta tags in index.html --------
+class TestSEO:
+    def test_html_has_og_and_jsonld(self, session):
+        r = session.get(f"{BASE_URL}/", timeout=20)
+        assert r.status_code == 200
+        html = r.text
+        # OG tags
+        assert 'property="og:title"' in html
+        assert 'property="og:description"' in html
+        assert 'property="og:image"' in html
+        # Twitter
+        assert 'name="twitter:card"' in html
+        # JSON-LD Person
+        assert 'application/ld+json' in html
+        assert '"@type": "Person"' in html or '"@type":"Person"' in html
