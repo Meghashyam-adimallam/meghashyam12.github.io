@@ -29,7 +29,7 @@ export default function ProjectDetail() {
   const idx = projects.findIndex((p) => p.id === id);
   const next = projects[(idx + 1) % projects.length];
   const cs = project.caseStudy;
-  const t = accentTokens[project.accent] || accentTokens.violet;
+  const t = accentTokens[project.accent] || accentTokens.cyan;
 
   return (
     <div className="relative min-h-screen text-white">

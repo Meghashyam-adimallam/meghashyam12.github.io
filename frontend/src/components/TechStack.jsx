@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Brain, Cpu, Server, Database } from "lucide-react";
+import { Brain, Cpu, Server, Database, BarChart3, Wrench } from "lucide-react";
 import { techStack, accentTokens } from "../data/mock";
 
 const iconFor = (name) => {
@@ -8,10 +8,14 @@ const iconFor = (name) => {
       return Brain;
     case "Machine Learning":
       return Cpu;
+    case "Data Science & Analytics":
+      return BarChart3;
     case "Backend & Deployment":
       return Server;
     case "Data & Infrastructure":
       return Database;
+    case "Tooling & Collaboration":
+      return Wrench;
     default:
       return Brain;
   }
@@ -49,7 +53,7 @@ export const TechStack = () => {
         <div className="mt-16 grid md:grid-cols-2 gap-6">
           {techStack.map((cat, idx) => {
             const Icon = iconFor(cat.category);
-            const t = accentTokens[cat.accent] || accentTokens.violet;
+            const t = accentTokens[cat.accent] || accentTokens.cyan;
             return (
               <motion.div
                 key={cat.category}

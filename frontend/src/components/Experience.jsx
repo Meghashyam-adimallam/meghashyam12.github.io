@@ -36,7 +36,7 @@ export const Experience = () => {
 
           <ol className="space-y-10 md:space-y-12">
             {experiences.map((exp, idx) => {
-              const t = accentTokens[exp.accent] || accentTokens.violet;
+              const t = accentTokens[exp.accent] || accentTokens.cyan;
               return (
                 <motion.li
                   key={`${exp.company}-${idx}`}

@@ -47,6 +47,16 @@ Build a modern, premium, production-grade AI/ML Engineer portfolio website posit
 - **OG image refreshed** to match the new colorful aesthetic.
 - **Testing**: 13/13 backend pytest + full frontend e2e — 100%/100% pass. All testids preserved; new ones for the additional project + 2-entry education.
 
+### Iteration 4 (May 11, 2026) — Final Palette + Content Polish
+- **Palette rebalanced** away from purple-dominant: new accent palette is **cyan / teal / sky / coral / amber / pink**. Aurora gradient now flows `#22D3EE → #2DD4BF → #FB923C → #F472B6`. Animated background blobs use cyan/teal/rose/amber/sky/pink. Body bg `#060818`. Buttons + scrollbar + selection all rethemed.
+- **Hero badges (×3)**: `Available for AI/ML Engineering Roles` + `Open to Remote & Relocation` (animated emerald dot) + `3+ years experience` — distinct testids.
+- **Hero copy**: intro now reads "AI/ML Engineer with 3+ years of experience…"
+- **About paragraph 0**: leads with "3+ years of experience"
+- **Certifications replaced (4 new, all 2025)**: AWS CCP (Credly link), IBM Generative AI Professional (Coursera link), IBM Data Science Professional (Coursera link), Deep Learning Specialization (Packt — no link, "Course certificate" label). Each card now has a `View Credential ↗` button.
+- **Tech Stack expanded to 6 categories**: AI / LLM Systems · Machine Learning · **Data Science & Analytics** (NEW — NumPy, Pandas, Matplotlib, Scikit-Learn, Power BI, Tableau) · Backend & Deployment · Data & Infrastructure · Tooling & Collaboration. New `BarChart3` and `Wrench` Lucide icons for the new categories.
+- **OG image refreshed** to the new cyan/teal/coral palette.
+- **Testing**: 13/13 backend pytest + full frontend e2e — **100%/100% pass**. All testids verified, credential URLs exact-match.
+
 ## Files
 - `/app/frontend/src/data/mock.js` — all content
 - `/app/frontend/src/pages/Portfolio.jsx` — page composition

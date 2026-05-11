@@ -29,7 +29,7 @@ export const Education = () => {
 
         <div className="mt-12 grid lg:grid-cols-2 gap-6">
           {education.map((edu, idx) => {
-            const t = accentTokens[edu.accent] || accentTokens.violet;
+            const t = accentTokens[edu.accent] || accentTokens.cyan;
             return (
               <motion.div
                 key={edu.school}

@@ -5,7 +5,7 @@ import { projects, accentTokens } from "../data/mock";
 
 const ProjectCard = ({ project, index }) => {
   const reverse = index % 2 === 1;
-  const t = accentTokens[project.accent] || accentTokens.violet;
+  const t = accentTokens[project.accent] || accentTokens.cyan;
   return (
     <motion.article
       initial={{ opacity: 0, y: 30 }}
