@@ -162,7 +162,7 @@ export default function ProjectDetail() {
             <p className="font-mono text-[11px] uppercase tracking-[0.3em] text-cyan-400 mb-6">
               // Outcomes
             </p>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-px bg-white/5 rounded-xl overflow-hidden border border-white/5">
+            <div className={`grid grid-cols-2 ${project.metrics.length >= 4 ? "md:grid-cols-4" : "md:grid-cols-3"} gap-px bg-white/5 rounded-xl overflow-hidden border border-white/5`}>
               {project.metrics.map((m, i) => (
                 <motion.div
                   key={m.label}

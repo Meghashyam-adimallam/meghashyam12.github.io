@@ -17,7 +17,7 @@ Build a modern, premium, production-grade AI/ML Engineer portfolio website posit
 - Resume: Live download from `/Meghashyam_Resume.pdf`
 
 ## Implemented (May 11, 2026)
-- **Sections:** Navbar (sticky), Hero, About (5 paragraphs + focus card), Experience timeline (3 roles), Featured Projects (3 cards with metrics), Tech Stack (4 categories), Certifications (4), Education (UAB), Contact (form + direct links), Footer
+- **Sections:** Navbar (sticky), Hero, About (5 paragraphs + focus card), Experience timeline (3 roles), Featured Projects (3 cards with metrics + Read case study + GitHub), Tech Stack (4 categories), Certifications (4), Education (UAB), Contact (form + direct links), Footer
 - **Typography:** Manrope (display) + Instrument Serif (italic accents) + JetBrains Mono (technical/metrics)
 - **Animations:** Framer Motion section reveals, marquee tech ticker, hover lifts, smooth scroll
 - **Backend endpoints:**
@@ -25,7 +25,15 @@ Build a modern, premium, production-grade AI/ML Engineer portfolio website posit
   - `POST /api/contact` (validated, stores submission, returns submission with id)
   - `GET /api/contact` (lists submissions, newest first, `_id` excluded)
   - `GET /api/status`, `POST /api/status` (legacy)
-- **Testing:** 11/11 backend pytest cases pass; frontend e2e by testing agent — 100% pass
+
+### Iteration 2 (May 11, 2026) — SEO + Case Studies
+- **SEO**: Full meta tags in `index.html` — title, description, keywords, Open Graph (og:type=profile, og:title/desc/url/image with 1200×630 dims), Twitter summary_large_image, canonical, JSON-LD Person schema with knowsAbout array, sameAs LinkedIn/GitHub, alumniOf UAB.
+- **OG image**: Custom-branded 1200×630 PNG at `/og-image.png` (262 KB) — rendered via `og.html` + headless Chrome.
+- **Case study pages**: Route `/projects/:id` with sections — Hero (tagline, role, year, source), Metrics bar, Problem, Architecture (step-by-step flow with cyan dots), Key Decisions (D1–D4 with body), Results bullets, Lessons + What's Next (paired cards), Stack + Next-Project link (cycles last→first), Back to portfolio.
+- **Project card dual CTAs**: Each card now exposes both "Read case study" (in-app link) and "GitHub" (external).
+- **Smart navbar**: When on `/projects/:id`, nav links emit `/#anchor` so they navigate home and scroll.
+- **Adaptive metrics grid**: 4-col when ≥4 metrics, 3-col when 3 metrics (qa project).
+- **Testing:** 13/13 backend pytest + frontend e2e — 100%/100% pass on iteration 2.
 
 ## Files
 - `/app/frontend/src/data/mock.js` — all content
