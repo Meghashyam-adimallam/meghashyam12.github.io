@@ -25,7 +25,7 @@ export const Experience = () => {
               things.
             </span>
           </h2>
-          <p className="mt-4 max-w-2xl text-violet-100/70 text-base sm:text-lg leading-relaxed">
+          <p className="mt-4 max-w-2xl text-cyan-100/70 text-base sm:text-lg leading-relaxed">
             Three roles, three production AI/ML stacks — research to deployment.
           </p>
         </motion.div>
@@ -63,10 +63,10 @@ export const Experience = () => {
 
                     <div className="relative grid md:grid-cols-12 gap-6 items-start">
                       <div className="md:col-span-3">
-                        <p className="font-mono text-xs text-violet-200/70 uppercase tracking-widest">
+                        <p className="font-mono text-xs text-cyan-200/70 uppercase tracking-widest">
                           {exp.period}
                         </p>
-                        <p className="mt-2 inline-flex items-center gap-1.5 text-xs text-violet-200/60">
+                        <p className="mt-2 inline-flex items-center gap-1.5 text-xs text-cyan-200/60">
                           <MapPin className="h-3 w-3" />
                           {exp.location}
                         </p>
@@ -77,7 +77,7 @@ export const Experience = () => {
                           <h3 className="font-display text-2xl sm:text-3xl font-semibold tracking-tight text-white">
                             {exp.role}
                           </h3>
-                          <span className="font-mono text-xs text-violet-300/60">@</span>
+                          <span className="font-mono text-xs text-cyan-300/60">@</span>
                           <p className={`font-mono text-sm font-medium ${t.text}`}>
                             {exp.company}
                           </p>
@@ -87,7 +87,7 @@ export const Experience = () => {
                           {exp.bullets.map((b, i) => (
                             <li
                               key={i}
-                              className="relative pl-5 text-violet-100/85 text-sm sm:text-base leading-relaxed"
+                              className="relative pl-5 text-cyan-100/85 text-sm sm:text-base leading-relaxed"
                             >
                               <Sparkles className={`absolute left-0 top-1.5 h-3 w-3 ${t.text}`} />
                               {b}

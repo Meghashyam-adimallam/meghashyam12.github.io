@@ -40,7 +40,7 @@ export const TechStack = () => {
               reach for.
             </span>
           </h2>
-          <p className="mt-4 max-w-2xl text-violet-100/70 text-base sm:text-lg leading-relaxed">
+          <p className="mt-4 max-w-2xl text-cyan-100/70 text-base sm:text-lg leading-relaxed">
             Production-tested across LLM serving, classical ML, deployment, and
             data infrastructure.
           </p>
@@ -71,7 +71,7 @@ export const TechStack = () => {
                     <Icon className="h-4 w-4" />
                   </div>
                   <div>
-                    <p className="font-mono text-[10px] uppercase tracking-widest text-violet-200/60">
+                    <p className="font-mono text-[10px] uppercase tracking-widest text-cyan-200/60">
                       Category {String(idx + 1).padStart(2, "0")}
                     </p>
                     <h3 className="font-display text-lg font-semibold text-white tracking-tight">

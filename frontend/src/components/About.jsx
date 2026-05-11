@@ -10,7 +10,7 @@ const SectionHeader = ({ eyebrow, title, subtitle, gradient = "aurora" }) => (
       {title}
     </h2>
     {subtitle && (
-      <p className="mt-4 text-violet-100/70 text-base sm:text-lg leading-relaxed max-w-2xl">
+      <p className="mt-4 text-cyan-100/70 text-base sm:text-lg leading-relaxed max-w-2xl">
         {subtitle}
       </p>
     )}
@@ -47,7 +47,7 @@ export const About = () => {
 
         <div className="mt-16 grid lg:grid-cols-12 gap-10">
           {/* Left — paragraphs */}
-          <div className="lg:col-span-8 space-y-6 text-violet-50/85 text-base sm:text-lg leading-relaxed">
+          <div className="lg:col-span-8 space-y-6 text-cyan-50/85 text-base sm:text-lg leading-relaxed">
             {profile.about.map((para, i) => (
               <motion.p
                 key={i}
@@ -75,12 +75,12 @@ export const About = () => {
             className="lg:col-span-4"
           >
             <div className="sticky top-24 gradient-border rounded-2xl glass p-6">
-              <p className="font-mono text-[11px] uppercase tracking-widest text-fuchsia-300">
+              <p className="font-mono text-[11px] uppercase tracking-widest text-rose-300">
                 Currently optimizing for
               </p>
               <ul className="mt-5 space-y-3">
                 {[
-                  ["Latency", "p50 inference under load", "text-violet-300"],
+                  ["Latency", "p50 inference under load", "text-cyan-300"],
                   ["Throughput", "tokens/sec on commodity GPUs", "text-cyan-300"],
                   ["Faithfulness", "RAG grounding & NLI verification", "text-pink-300"],
                   ["Cost", "$/1K requests in production", "text-indigo-300"],
@@ -92,7 +92,7 @@ export const About = () => {
                     <span className={`font-display text-sm font-medium ${color}`}>
                       {k}
                     </span>
-                    <span className="text-right text-xs text-violet-200/60 max-w-[55%]">
+                    <span className="text-right text-xs text-cyan-200/60 max-w-[55%]">
                       {v}
                     </span>
                   </li>
@@ -101,7 +101,7 @@ export const About = () => {
 
               <div className="mt-6 grid grid-cols-2 gap-3 pt-4 border-t border-white/5">
                 <div>
-                  <p className="font-mono text-[10px] uppercase tracking-widest text-violet-300/80">
+                  <p className="font-mono text-[10px] uppercase tracking-widest text-cyan-300/80">
                     Years
                   </p>
                   <p className="font-display text-2xl text-gradient-aurora font-bold mt-1">

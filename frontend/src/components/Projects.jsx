@@ -45,7 +45,7 @@ const ProjectCard = ({ project, index }) => {
           <h3 className="font-display text-2xl sm:text-3xl font-semibold tracking-tight text-white leading-tight">
             {project.title}
           </h3>
-          <p className="mt-4 text-violet-100/75 text-sm sm:text-base leading-relaxed">
+          <p className="mt-4 text-cyan-100/75 text-sm sm:text-base leading-relaxed">
             {project.description}
           </p>
 
@@ -54,7 +54,7 @@ const ProjectCard = ({ project, index }) => {
             {project.highlights.map((h) => (
               <li
                 key={h}
-                className="flex items-center gap-2.5 text-sm text-violet-50/85"
+                className="flex items-center gap-2.5 text-sm text-cyan-50/85"
               >
                 <span className={`h-1.5 w-1.5 rounded-full bg-gradient-to-br ${t.ring} flex-shrink-0`} />
                 {h}
@@ -69,13 +69,13 @@ const ProjectCard = ({ project, index }) => {
                 key={m.label}
                 className="relative gradient-border rounded-xl glass px-3 py-3"
               >
-                <p className="font-mono text-[10px] uppercase tracking-widest text-violet-200/70">
+                <p className="font-mono text-[10px] uppercase tracking-widest text-cyan-200/70">
                   {m.label}
                 </p>
                 <p className={`font-mono mt-1 text-lg font-semibold ${t.text} leading-tight`}>
                   {m.value}
                 </p>
-                <p className="font-mono text-[10px] text-violet-200/50 mt-0.5">
+                <p className="font-mono text-[10px] text-cyan-200/50 mt-0.5">
                   {m.caption}
                 </p>
               </div>
@@ -107,7 +107,7 @@ const ProjectCard = ({ project, index }) => {
                 href={project.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-medium glass hover:bg-white/10 text-violet-100 hover:text-white transition-colors duration-200`}
+                className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-medium glass hover:bg-white/10 text-cyan-100 hover:text-white transition-colors duration-200`}
                 data-testid={`project-github-${project.id}`}
               >
                 <Github className="h-3.5 w-3.5" />
@@ -148,7 +148,7 @@ export const Projects = () => {
               </span>
             </h2>
           </div>
-          <p className="max-w-md text-violet-100/70 text-base leading-relaxed">
+          <p className="max-w-md text-cyan-100/70 text-base leading-relaxed">
             Selected work across LLM inference systems, multi-agent RAG
             architectures, applied ML for security, and research tooling.
           </p>

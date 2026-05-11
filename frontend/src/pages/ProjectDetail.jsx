@@ -46,7 +46,7 @@ export default function ProjectDetail() {
             <motion.div variants={fadeUp} initial="hidden" animate="show" custom={0}>
               <Link
                 to="/#projects"
-                className="inline-flex items-center gap-2 text-sm text-violet-100/70 hover:text-white transition-colors duration-200"
+                className="inline-flex items-center gap-2 text-sm text-cyan-100/70 hover:text-white transition-colors duration-200"
                 data-testid="case-study-back"
               >
                 <ArrowLeft className="h-4 w-4" />
@@ -62,7 +62,7 @@ export default function ProjectDetail() {
               className={`mt-10 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass`}
             >
               <Sparkles className={`h-3.5 w-3.5 ${t.text}`} />
-              <span className="font-mono text-[11px] uppercase tracking-[0.3em] text-violet-100/90">
+              <span className="font-mono text-[11px] uppercase tracking-[0.3em] text-cyan-100/90">
                 Case Study {project.index} — {project.category}
               </span>
             </motion.p>
@@ -100,7 +100,7 @@ export default function ProjectDetail() {
                 ["Year", cs.year],
               ].map(([k, v]) => (
                 <div key={k} className="gradient-border rounded-xl glass p-5">
-                  <p className="font-mono text-[10px] uppercase tracking-widest text-violet-200/70">
+                  <p className="font-mono text-[10px] uppercase tracking-widest text-cyan-200/70">
                     {k}
                   </p>
                   <p className="mt-2 text-white font-medium text-sm">{v}</p>
@@ -113,7 +113,7 @@ export default function ProjectDetail() {
                 className="gradient-border rounded-xl glass p-5 hover:bg-white/[0.06] transition-colors duration-200 group"
                 data-testid="case-study-github"
               >
-                <p className="font-mono text-[10px] uppercase tracking-widest text-violet-200/70">
+                <p className="font-mono text-[10px] uppercase tracking-widest text-cyan-200/70">
                   Source
                 </p>
                 <p className={`mt-2 inline-flex items-center gap-1.5 text-white font-medium text-sm group-hover:text-cyan-300 transition-colors`}>
@@ -163,13 +163,13 @@ export default function ProjectDetail() {
                   transition={{ duration: 0.5, delay: i * 0.05 }}
                   className="gradient-border rounded-xl glass p-5"
                 >
-                  <p className="font-mono text-[10px] uppercase tracking-widest text-violet-200/70">
+                  <p className="font-mono text-[10px] uppercase tracking-widest text-cyan-200/70">
                     {m.label}
                   </p>
                   <p className={`font-mono mt-2 text-3xl font-bold ${t.text} leading-tight`}>
                     {m.value}
                   </p>
-                  <p className="font-mono text-[10px] text-violet-200/50 mt-1">
+                  <p className="font-mono text-[10px] text-cyan-200/50 mt-1">
                     {m.caption}
                   </p>
                 </motion.div>
@@ -194,7 +194,7 @@ export default function ProjectDetail() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.7 }}
-              className="lg:col-span-9 text-violet-50/90 text-lg leading-relaxed"
+              className="lg:col-span-9 text-cyan-50/90 text-lg leading-relaxed"
               data-testid="case-study-problem"
             >
               {cs.problem}
@@ -212,7 +212,7 @@ export default function ProjectDetail() {
               <h2 className="font-display mt-3 text-3xl font-bold tracking-tighter text-white">
                 Architecture
               </h2>
-              <p className="mt-4 text-sm text-violet-100/70 leading-relaxed">
+              <p className="mt-4 text-sm text-cyan-100/70 leading-relaxed">
                 The data flow from request to response — each node owns one
                 responsibility.
               </p>
@@ -238,7 +238,7 @@ export default function ProjectDetail() {
                       }}
                       className="grid grid-cols-[40px_1fr] sm:grid-cols-[60px_240px_1fr] items-center gap-4"
                     >
-                      <span className="font-mono text-xs text-violet-200/70">
+                      <span className="font-mono text-xs text-cyan-200/70">
                         {String(i + 1).padStart(2, "0")}
                       </span>
                       <div className={`inline-flex items-center gap-2 px-3 py-2 rounded-md glass border ${t.chip}`}>
@@ -247,12 +247,12 @@ export default function ProjectDetail() {
                           {step.node}
                         </span>
                       </div>
-                      <span className="text-sm text-violet-100/75">{step.note}</span>
+                      <span className="text-sm text-cyan-100/75">{step.note}</span>
                     </motion.li>
                   ))}
                 </ol>
 
-                <p className="relative mt-6 pt-5 border-t border-white/5 font-mono text-[10px] uppercase tracking-widest text-violet-200/60">
+                <p className="relative mt-6 pt-5 border-t border-white/5 font-mono text-[10px] uppercase tracking-widest text-cyan-200/60">
                   flow ⟶ each step measured, observable, replaceable
                 </p>
               </div>
@@ -270,7 +270,7 @@ export default function ProjectDetail() {
               <h2 className="font-display mt-3 text-3xl font-bold tracking-tighter text-white">
                 Key decisions
               </h2>
-              <p className="mt-4 text-sm text-violet-100/70 leading-relaxed">
+              <p className="mt-4 text-sm text-cyan-100/70 leading-relaxed">
                 Engineering choices — and the tradeoffs behind them.
               </p>
             </div>
@@ -296,7 +296,7 @@ export default function ProjectDetail() {
                       {d.title}
                     </h3>
                   </div>
-                  <p className="mt-3 pl-8 text-violet-100/80 text-sm sm:text-base leading-relaxed">
+                  <p className="mt-3 pl-8 text-cyan-100/80 text-sm sm:text-base leading-relaxed">
                     {d.body}
                   </p>
                 </motion.div>
@@ -325,7 +325,7 @@ export default function ProjectDetail() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, amount: 0.2 }}
                   transition={{ duration: 0.4, delay: i * 0.05 }}
-                  className="flex items-start gap-3 text-violet-50/90 text-base sm:text-lg leading-relaxed"
+                  className="flex items-start gap-3 text-cyan-50/90 text-base sm:text-lg leading-relaxed"
                 >
                   <span className={`mt-2 h-1.5 w-1.5 rounded-full bg-gradient-to-br ${t.ring} flex-shrink-0`} />
                   {r}
@@ -349,7 +349,7 @@ export default function ProjectDetail() {
               <p className={`relative font-mono text-[11px] uppercase tracking-[0.3em] ${t.text}`}>
                 // What I learned
               </p>
-              <p className="relative font-serif mt-4 text-xl sm:text-2xl italic text-violet-50/95 leading-snug">
+              <p className="relative font-serif mt-4 text-xl sm:text-2xl italic text-cyan-50/95 leading-snug">
                 {cs.lessons}
               </p>
             </motion.div>
@@ -365,7 +365,7 @@ export default function ProjectDetail() {
               <p className="relative font-mono text-[11px] uppercase tracking-[0.3em] text-cyan-300">
                 // What&rsquo;s next
               </p>
-              <p className="relative mt-4 text-base sm:text-lg text-violet-100/85 leading-relaxed">
+              <p className="relative mt-4 text-base sm:text-lg text-cyan-100/85 leading-relaxed">
                 {cs.whatNext}
               </p>
             </motion.div>
@@ -376,7 +376,7 @@ export default function ProjectDetail() {
         <section className="relative py-20 md:py-24">
           <div className="max-w-5xl mx-auto px-6 md:px-10">
             <div className="flex flex-wrap items-center gap-2">
-              <p className="font-mono text-[11px] uppercase tracking-widest text-violet-200/70 mr-2">
+              <p className="font-mono text-[11px] uppercase tracking-widest text-cyan-200/70 mr-2">
                 Stack:
               </p>
               {project.stack.map((s) => (
@@ -414,7 +414,7 @@ export default function ProjectDetail() {
             <div className="mt-10 flex flex-wrap items-center justify-between gap-4 pt-8 border-t border-white/5">
               <Link
                 to="/"
-                className="inline-flex items-center gap-2 text-sm text-violet-100/70 hover:text-white transition-colors duration-200"
+                className="inline-flex items-center gap-2 text-sm text-cyan-100/70 hover:text-white transition-colors duration-200"
                 data-testid="case-study-back-home"
               >
                 <ArrowLeft className="h-4 w-4" />
@@ -422,7 +422,7 @@ export default function ProjectDetail() {
               </Link>
               <a
                 href={`mailto:${profile.email}`}
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-medium text-white bg-gradient-to-r from-violet-500 via-fuchsia-500 to-cyan-400 hover:from-violet-400 hover:via-fuchsia-400 hover:to-cyan-300 transition-[background] duration-300 glow-violet"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-medium text-white bg-gradient-to-r from-cyan-400 via-teal-400 to-sky-500 hover:from-cyan-300 hover:via-teal-300 hover:to-sky-400 transition-[background] duration-300 glow-violet"
               >
                 Get in touch
                 <ArrowUpRight className="h-3.5 w-3.5" />

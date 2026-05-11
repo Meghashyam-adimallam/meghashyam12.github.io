@@ -13,7 +13,7 @@ export const Footer = () => {
             <span className="text-white">{profile.name}</span>
             <span className="text-gradient-aurora">.</span>
           </p>
-          <p className="font-mono text-[11px] uppercase tracking-widest text-violet-200/60 mt-1">
+          <p className="font-mono text-[11px] uppercase tracking-widest text-cyan-200/60 mt-1">
             AI/ML Engineer · LLM Systems · {new Date().getFullYear()}
           </p>
         </div>
@@ -32,7 +32,7 @@ export const Footer = () => {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="LinkedIn"
-            className="inline-flex items-center justify-center h-9 w-9 rounded-full glass text-violet-300 hover:text-white hover:bg-white/10 transition-colors duration-200"
+            className="inline-flex items-center justify-center h-9 w-9 rounded-full glass text-cyan-300 hover:text-white hover:bg-white/10 transition-colors duration-200"
             data-testid="footer-linkedin"
           >
             <Linkedin className="h-4 w-4" />
@@ -49,7 +49,7 @@ export const Footer = () => {
           </a>
         </div>
 
-        <p className="font-mono text-[11px] text-violet-200/50">
+        <p className="font-mono text-[11px] text-cyan-200/50">
           Designed & built with intent.
         </p>
       </div>

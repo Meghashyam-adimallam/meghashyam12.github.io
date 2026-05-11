@@ -13,16 +13,16 @@
     position: relative; width: 1200px; height: 630px; padding: 64px 72px;
     display: grid; grid-template-columns: 1.35fr 1fr; gap: 56px; align-items: center;
     background:
-      radial-gradient(ellipse 80% 60% at 15% 0%, rgba(168,85,247,0.45), transparent 60%),
-      radial-gradient(ellipse 60% 50% at 90% 10%, rgba(34,211,238,0.35), transparent 60%),
-      radial-gradient(ellipse 70% 60% at 70% 100%, rgba(236,72,153,0.30), transparent 60%),
-      radial-gradient(ellipse 80% 70% at 0% 95%, rgba(99,102,241,0.35), transparent 60%),
+      radial-gradient(ellipse 80% 60% at 15% 0%, rgba(34,211,238,0.45), transparent 60%),
+      radial-gradient(ellipse 60% 50% at 90% 10%, rgba(45,212,191,0.40), transparent 60%),
+      radial-gradient(ellipse 70% 60% at 70% 100%, rgba(251,113,133,0.35), transparent 60%),
+      radial-gradient(ellipse 80% 70% at 0% 95%, rgba(251,191,36,0.30), transparent 60%),
       linear-gradient(to right, rgba(255,255,255,0.04) 1px, transparent 1px),
       linear-gradient(to bottom, rgba(255,255,255,0.04) 1px, transparent 1px),
-      #07061A;
+      #060818;
     background-size: auto, auto, auto, auto, 56px 56px, 56px 56px, auto;
   }
-  .signature { position: absolute; right: 72px; top: 64px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.28em; color: rgba(220,210,255,0.6); text-transform: uppercase; }
+  .signature { position: absolute; right: 72px; top: 64px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.28em; color: rgba(207,250,254,0.6); text-transform: uppercase; }
   .badge {
     display: inline-flex; align-items: center; gap: 10px; padding: 10px 16px;
     background: rgba(255,255,255,0.04);
@@ -30,21 +30,21 @@
     backdrop-filter: blur(18px);
     border-radius: 999px;
     font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.28em; text-transform: uppercase;
-    color: #E9D5FF;
+    color: #CFFAFE;
   }
-  .dot { width: 9px; height: 9px; background: linear-gradient(135deg,#A78BFA,#22D3EE); border-radius: 50%; box-shadow: 0 0 18px rgba(168,85,247,0.8); }
+  .dot { width: 9px; height: 9px; background: linear-gradient(135deg,#22D3EE,#2DD4BF); border-radius: 50%; box-shadow: 0 0 18px rgba(34,211,238,0.8); }
   h1 { margin-top: 28px; font-size: 92px; font-weight: 800; letter-spacing: -0.04em; line-height: 0.94; }
   .name-light { color: #FFFFFF; }
   .name-grad {
-    background: linear-gradient(120deg, #C084FC 0%, #818CF8 35%, #22D3EE 65%, #F0ABFC 100%);
+    background: linear-gradient(120deg, #22D3EE 0%, #2DD4BF 30%, #FB923C 65%, #F472B6 100%);
     -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
   }
-  .role { margin-top: 18px; font-family: 'Instrument Serif', serif; font-style: italic; font-size: 34px; color: #F5F3FF; }
-  .role .sep { font-family: 'JetBrains Mono', monospace; font-style: normal; color: rgba(196,181,253,0.55); font-size: 18px; margin: 0 12px; }
-  .role .sub { font-style: normal; font-family: 'Manrope', sans-serif; font-weight: 600; color: rgba(221,214,254,0.85); font-size: 22px; letter-spacing: -0.01em; }
-  .stack { margin-top: 24px; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: rgba(165,180,252,0.85); }
+  .role { margin-top: 18px; font-family: 'Instrument Serif', serif; font-style: italic; font-size: 34px; color: #F0FDFA; }
+  .role .sep { font-family: 'JetBrains Mono', monospace; font-style: normal; color: rgba(165,243,252,0.55); font-size: 18px; margin: 0 12px; }
+  .role .sub { font-style: normal; font-family: 'Manrope', sans-serif; font-weight: 600; color: rgba(207,250,254,0.85); font-size: 22px; letter-spacing: -0.01em; }
+  .stack { margin-top: 24px; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: rgba(165,243,252,0.85); }
 
-  .photo-wrap { position: relative; width: 100%; aspect-ratio: 4/5; max-height: 490px; border-radius: 22px; padding: 1.5px; background: linear-gradient(135deg, rgba(192,132,252,0.85), rgba(99,102,241,0.45) 35%, rgba(34,211,238,0.7) 65%, rgba(240,171,252,0.6)); }
+  .photo-wrap { position: relative; width: 100%; aspect-ratio: 4/5; max-height: 490px; border-radius: 22px; padding: 1.5px; background: linear-gradient(135deg, rgba(34,211,238,0.85), rgba(45,212,191,0.55) 35%, rgba(251,146,60,0.7) 65%, rgba(244,114,182,0.6)); }
   .photo-inner { position: relative; width: 100%; height: 100%; border-radius: 20px; overflow: hidden; background: #0a0820; }
   .photo-inner img { width: 100%; height: 100%; object-fit: cover; }
   .photo-inner::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(7,6,26,0.85), transparent 50%); }
@@ -71,9 +71,9 @@
   .chip .l { font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase; color: rgba(221,214,254,0.75); }
   .chip .v { font-size: 22px; font-weight: 700; margin-top: 4px; }
   .chip.left { left: -18px; top: 80px; }
-  .chip.left .v { background: linear-gradient(120deg, #C084FC, #818CF8, #22D3EE); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+  .chip.left .v { background: linear-gradient(120deg, #22D3EE, #2DD4BF, #38BDF8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
   .chip.right { right: -18px; bottom: 110px; }
-  .chip.right .v { background: linear-gradient(120deg, #F0ABFC, #C084FC, #818CF8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+  .chip.right .v { background: linear-gradient(120deg, #F472B6, #FB923C, #FBBF24); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
 </style>
 </head>
 <body>

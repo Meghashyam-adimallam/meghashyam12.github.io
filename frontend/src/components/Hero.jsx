@@ -26,12 +26,36 @@ export const Hero = () => {
             initial="hidden"
             animate="show"
             custom={0}
-            className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass"
-            data-testid="hero-status-badge"
+            className="flex flex-wrap items-center gap-2"
           >
-            <Sparkles className="h-3.5 w-3.5 text-fuchsia-300" />
-            <span className="font-mono text-[11px] uppercase tracking-[0.22em] text-violet-100/90">
-              Available for AI/ML Engineering Roles
+            <span
+              className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass"
+              data-testid="hero-status-badge"
+            >
+              <Sparkles className="h-3.5 w-3.5 text-cyan-300" />
+              <span className="font-mono text-[11px] uppercase tracking-[0.22em] text-cyan-50/90">
+                Available for AI/ML Engineering Roles
+              </span>
+            </span>
+            <span
+              className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass"
+              data-testid="hero-availability-badge"
+            >
+              <span className="relative inline-flex h-2 w-2">
+                <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-60 animate-ping" />
+                <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
+              </span>
+              <span className="font-mono text-[11px] uppercase tracking-[0.22em] text-emerald-100/95">
+                Open to Remote & Relocation
+              </span>
+            </span>
+            <span
+              className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass"
+              data-testid="hero-experience-badge"
+            >
+              <span className="font-mono text-[11px] uppercase tracking-[0.22em] text-amber-100/95">
+                3+ years experience
+              </span>
             </span>
           </motion.div>
 
@@ -55,12 +79,12 @@ export const Hero = () => {
             initial="hidden"
             animate="show"
             custom={2}
-            className="mt-6 font-serif text-2xl sm:text-3xl italic text-violet-50"
+            className="mt-6 font-serif text-2xl sm:text-3xl italic text-cyan-50"
             data-testid="hero-title"
           >
             {profile.title}
-            <span className="not-italic font-mono text-base text-violet-300/70"> // </span>
-            <span className="font-display not-italic text-xl sm:text-2xl text-violet-200/80 font-medium">
+            <span className="not-italic font-mono text-base text-cyan-300/70"> // </span>
+            <span className="font-display not-italic text-xl sm:text-2xl text-cyan-200/80 font-medium">
               {profile.subtitle}
             </span>
           </motion.p>
@@ -70,7 +94,7 @@ export const Hero = () => {
             initial="hidden"
             animate="show"
             custom={3}
-            className="mt-6 max-w-2xl text-base sm:text-lg text-violet-100/70 leading-relaxed"
+            className="mt-6 max-w-2xl text-base sm:text-lg text-cyan-100/70 leading-relaxed"
             data-testid="hero-intro"
           >
             {profile.hero.intro}
@@ -91,13 +115,13 @@ export const Hero = () => {
             initial="hidden"
             animate="show"
             custom={5}
-            className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-violet-100/70"
+            className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-cyan-100/70"
           >
             <span className="inline-flex items-center gap-2">
               <MapPin className="h-3.5 w-3.5 text-cyan-300" />
               {profile.location}
             </span>
-            <span className="font-mono text-xs text-violet-200/60">
+            <span className="font-mono text-xs text-cyan-200/60">
               MS Data Science · UAB · GPA 4.0
             </span>
           </motion.div>
@@ -112,7 +136,7 @@ export const Hero = () => {
           >
             <a
               href="#projects"
-              className="group relative inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-medium text-white bg-gradient-to-r from-violet-500 via-fuchsia-500 to-cyan-400 hover:from-violet-400 hover:via-fuchsia-400 hover:to-cyan-300 transition-[background] duration-300 glow-violet"
+              className="group relative inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-medium text-white bg-gradient-to-r from-cyan-400 via-teal-400 to-sky-500 hover:from-cyan-300 hover:via-teal-300 hover:to-sky-400 transition-[background] duration-300 glow-violet"
               data-testid="hero-view-projects-btn"
             >
               View Projects
@@ -133,7 +157,7 @@ export const Hero = () => {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
-              className="inline-flex items-center justify-center h-11 w-11 rounded-full glass text-violet-100 hover:text-white hover:bg-white/10 transition-colors duration-200"
+              className="inline-flex items-center justify-center h-11 w-11 rounded-full glass text-cyan-100 hover:text-white hover:bg-white/10 transition-colors duration-200"
               data-testid="hero-linkedin-btn"
             >
               <Linkedin className="h-4 w-4" />
@@ -143,7 +167,7 @@ export const Hero = () => {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
-              className="inline-flex items-center justify-center h-11 w-11 rounded-full glass text-violet-100 hover:text-white hover:bg-white/10 transition-colors duration-200"
+              className="inline-flex items-center justify-center h-11 w-11 rounded-full glass text-cyan-100 hover:text-white hover:bg-white/10 transition-colors duration-200"
               data-testid="hero-github-btn"
             >
               <Github className="h-4 w-4" />
@@ -161,11 +185,11 @@ export const Hero = () => {
           <div className="relative aspect-[4/5] w-full max-w-md mx-auto">
             {/* Multi-color glow halo */}
             <div className="absolute -inset-10 rounded-full opacity-80 blur-3xl">
-              <div className="absolute inset-0 bg-gradient-to-tr from-violet-500/40 via-fuchsia-400/20 to-cyan-400/40 rounded-full" />
+              <div className="absolute inset-0 bg-gradient-to-tr from-cyan-400/40 via-teal-400/20 to-rose-400/30 rounded-full" />
             </div>
 
             {/* Gradient ring frame */}
-            <div className="relative h-full w-full p-[1.5px] rounded-3xl bg-gradient-to-br from-violet-400/70 via-fuchsia-400/50 to-cyan-300/70">
+            <div className="relative h-full w-full p-[1.5px] rounded-3xl bg-gradient-to-br from-cyan-300/70 via-teal-300/50 to-rose-300/60">
               <div className="h-full w-full rounded-[22px] overflow-hidden glass-strong relative">
                 <img
                   src={profile.photoUrl}
@@ -175,8 +199,8 @@ export const Hero = () => {
                   data-testid="hero-profile-photo"
                 />
                 {/* Gradient tint */}
-                <div className="absolute inset-0 bg-gradient-to-t from-[#07061A]/85 via-transparent to-violet-500/10 pointer-events-none" />
-                <div className="absolute inset-0 mix-blend-overlay opacity-30 bg-gradient-to-tr from-fuchsia-500/20 via-transparent to-cyan-400/20 pointer-events-none" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#07061A]/85 via-transparent to-cyan-500/10 pointer-events-none" />
+                <div className="absolute inset-0 mix-blend-overlay opacity-30 bg-gradient-to-tr from-rose-400/15 via-transparent to-cyan-400/20 pointer-events-none" />
 
                 {/* Info card */}
                 <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between px-4 py-3 rounded-xl glass-strong">
@@ -188,9 +212,9 @@ export const Hero = () => {
                       Meghashyam A.
                     </p>
                   </div>
-                  <div className="text-right font-mono text-[10px] text-violet-200/70">
+                  <div className="text-right font-mono text-[10px] text-cyan-200/70">
                     <p>v3.0 · AI/ML</p>
-                    <p className="text-violet-200/50">since 2022</p>
+                    <p className="text-cyan-200/50">since 2022</p>
                   </div>
                 </div>
               </div>
@@ -203,7 +227,7 @@ export const Hero = () => {
               transition={{ duration: 0.7, delay: 0.6 }}
               className="absolute -left-5 top-10 hidden sm:flex flex-col gap-1 px-3.5 py-2.5 rounded-xl glass-strong"
             >
-              <span className="font-mono text-[10px] uppercase tracking-widest text-violet-300/80">
+              <span className="font-mono text-[10px] uppercase tracking-widest text-cyan-300/80">
                 inference / s
               </span>
               <span className="font-mono text-xl font-semibold text-gradient-aurora">
@@ -230,7 +254,7 @@ export const Hero = () => {
               className="absolute -bottom-6 left-1/2 -translate-x-1/2 hidden md:flex items-center gap-2 px-4 py-2 rounded-full glass-strong"
             >
               <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse-soft" />
-              <span className="font-mono text-[10px] uppercase tracking-[0.25em] text-violet-100">
+              <span className="font-mono text-[10px] uppercase tracking-[0.25em] text-cyan-100">
                 Hallucination 50 → 0%
               </span>
             </motion.div>
@@ -249,10 +273,10 @@ export const Hero = () => {
                 key={i}
                 className="font-mono text-xs uppercase tracking-[0.25em] mx-8 inline-flex items-center gap-8"
               >
-                <span className={i % 4 === 0 ? "text-violet-300" : i % 4 === 1 ? "text-cyan-300" : i % 4 === 2 ? "text-pink-300" : "text-indigo-300"}>
+                <span className={i % 4 === 0 ? "text-cyan-300" : i % 4 === 1 ? "text-cyan-300" : i % 4 === 2 ? "text-pink-300" : "text-indigo-300"}>
                   {w}
                 </span>
-                <span className="text-fuchsia-400/40">●</span>
+                <span className="text-rose-400/40">●</span>
               </span>
             ))}
           </div>

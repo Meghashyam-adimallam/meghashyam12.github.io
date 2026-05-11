@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Award } from "lucide-react";
+import { Award, ArrowUpRight } from "lucide-react";
 import { certifications, accentTokens } from "../data/mock";
 
 export const Certifications = () => {
@@ -24,11 +24,14 @@ export const Certifications = () => {
               Credentials.
             </span>
           </h2>
+          <p className="mt-4 max-w-2xl text-cyan-50/70 text-base sm:text-lg leading-relaxed">
+            Verified in 2025 — across AWS, IBM, and applied deep learning.
+          </p>
         </motion.div>
 
         <div className="mt-12 grid md:grid-cols-2 gap-5">
           {certifications.map((c, idx) => {
-            const t = accentTokens[c.accent] || accentTokens.violet;
+            const t = accentTokens[c.accent] || accentTokens.cyan;
             return (
               <motion.div
                 key={c.name}
@@ -40,23 +43,42 @@ export const Certifications = () => {
                   delay: idx * 0.05,
                   ease: [0.22, 1, 0.36, 1],
                 }}
-                className={`group relative gradient-border rounded-2xl glass p-5 flex items-start gap-4 hover:-translate-y-1 transition-transform duration-300 ${t.glow}`}
+                className={`group relative gradient-border rounded-2xl glass p-6 hover:-translate-y-1 transition-transform duration-300 ${t.glow}`}
                 data-testid={`cert-card-${idx}`}
               >
                 <div className={`absolute -top-8 -right-8 h-24 w-24 ${t.blob} blur-2xl rounded-full pointer-events-none`} />
 
-                <div className={`relative flex-shrink-0 inline-flex h-11 w-11 items-center justify-center rounded-xl glass-strong ${t.text}`}>
-                  <Award className="h-4 w-4" />
+                <div className="relative flex items-start gap-4">
+                  <div className={`flex-shrink-0 inline-flex h-11 w-11 items-center justify-center rounded-xl glass-strong ${t.text}`}>
+                    <Award className="h-4 w-4" />
+                  </div>
+                  <div className="flex-1 min-w-0">
+                    <h3 className="font-display text-base sm:text-lg font-semibold text-white leading-tight">
+                      {c.name}
+                    </h3>
+                    <p className="mt-1 text-sm text-cyan-50/70">{c.issuer}</p>
+                  </div>
+                  <span className={`font-mono text-xs px-2 py-0.5 rounded-full border ${t.chip} flex-shrink-0`}>
+                    {c.year}
+                  </span>
                 </div>
-                <div className="relative flex-1 min-w-0">
-                  <h3 className="font-display text-base font-semibold text-white leading-tight">
-                    {c.name}
-                  </h3>
-                  <p className="mt-1 text-sm text-violet-100/70">{c.issuer}</p>
-                </div>
-                <span className="relative font-mono text-xs text-violet-200/70 flex-shrink-0">
-                  {c.year}
-                </span>
+
+                {c.credentialUrl ? (
+                  <a
+                    href={c.credentialUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`relative mt-5 inline-flex items-center gap-1.5 text-sm font-medium ${t.text} hover:text-white transition-colors duration-200`}
+                    data-testid={`cert-credential-${idx}`}
+                  >
+                    View Credential
+                    <ArrowUpRight className="h-3.5 w-3.5" />
+                  </a>
+                ) : (
+                  <p className="relative mt-5 text-xs font-mono text-cyan-100/50">
+                    Course certificate
+                  </p>
+                )}
               </motion.div>
             );
           })}

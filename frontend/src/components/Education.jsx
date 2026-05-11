@@ -51,7 +51,7 @@ export const Education = () => {
                     <div className={`inline-flex h-11 w-11 items-center justify-center rounded-xl glass-strong ${t.text}`}>
                       <GraduationCap className="h-5 w-5" />
                     </div>
-                    <p className="font-mono text-[11px] uppercase tracking-widest text-violet-200/70">
+                    <p className="font-mono text-[11px] uppercase tracking-widest text-cyan-200/70">
                       {idx === 0 ? "Graduate School" : "Undergraduate"}
                     </p>
                   </div>
@@ -64,7 +64,7 @@ export const Education = () => {
                 <h3 className="relative font-display mt-6 text-xl sm:text-2xl font-semibold tracking-tight text-white leading-tight">
                   {edu.school}
                 </h3>
-                <p className="relative mt-2 font-serif italic text-lg text-violet-100/90">
+                <p className="relative mt-2 font-serif italic text-lg text-cyan-100/90">
                   {edu.degree}
                 </p>
                 {edu.specialization && (
@@ -73,7 +73,7 @@ export const Education = () => {
                   </p>
                 )}
 
-                <div className="relative mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-violet-200/70">
+                <div className="relative mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-cyan-200/70">
                   <span className="font-mono">{edu.period}</span>
                   <span className="inline-flex items-center gap-1.5">
                     <MapPin className="h-3 w-3" />
@@ -84,13 +84,13 @@ export const Education = () => {
                 {edu.gpa && (
                   <div className="relative mt-6 flex items-end justify-between gap-4 pt-5 border-t border-white/5">
                     <div>
-                      <p className="font-mono text-[10px] uppercase tracking-widest text-violet-200/70">
+                      <p className="font-mono text-[10px] uppercase tracking-widest text-cyan-200/70">
                         GPA
                       </p>
                       <p className="font-display text-5xl font-bold mt-1 leading-none text-gradient-aurora">
                         {edu.gpa.split(" / ")[0]}
                       </p>
-                      <p className="font-mono text-[10px] text-violet-200/60 mt-1">
+                      <p className="font-mono text-[10px] text-cyan-200/60 mt-1">
                         of {edu.gpa.split(" / ")[1]}
                       </p>
                     </div>

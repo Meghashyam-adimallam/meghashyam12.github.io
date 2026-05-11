@@ -44,7 +44,7 @@ export const Navbar = () => {
             {profile.shortName}
             <span className="text-gradient-aurora">.</span>
           </span>
-          <span className="hidden sm:inline font-mono text-[11px] text-violet-300/60 uppercase tracking-widest">
+          <span className="hidden sm:inline font-mono text-[11px] text-cyan-300/60 uppercase tracking-widest">
             / ai-eng
           </span>
         </a>
@@ -54,7 +54,7 @@ export const Navbar = () => {
             <li key={item.href}>
               <a
                 href={hrefFor(item.href)}
-                className="px-3 py-2 text-sm text-violet-100/70 hover:text-white transition-colors duration-200"
+                className="px-3 py-2 text-sm text-cyan-100/70 hover:text-white transition-colors duration-200"
                 data-testid={`nav-link-${item.label.toLowerCase()}`}
               >
                 {item.label}
@@ -67,7 +67,7 @@ export const Navbar = () => {
           href={profile.resumeUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="hidden md:inline-flex items-center gap-1.5 text-sm font-medium text-white px-4 py-2 rounded-full bg-gradient-to-r from-violet-500 via-fuchsia-500 to-cyan-400 hover:from-violet-400 hover:via-fuchsia-400 hover:to-cyan-300 transition-[background] duration-300 glow-violet"
+          className="hidden md:inline-flex items-center gap-1.5 text-sm font-medium text-white px-4 py-2 rounded-full bg-gradient-to-r from-cyan-400 via-teal-400 to-sky-500 hover:from-cyan-300 hover:via-teal-300 hover:to-sky-400 transition-[background] duration-300 glow-violet"
           data-testid="navbar-resume-btn"
         >
           Resume
@@ -100,7 +100,7 @@ export const Navbar = () => {
                   key={item.href}
                   href={hrefFor(item.href)}
                   onClick={() => setOpen(false)}
-                  className="py-2 text-base text-violet-100/90 hover:text-white"
+                  className="py-2 text-base text-cyan-100/90 hover:text-white"
                   data-testid={`mobile-nav-link-${item.label.toLowerCase()}`}
                 >
                   {item.label}
@@ -110,7 +110,7 @@ export const Navbar = () => {
                 href={profile.resumeUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-2 inline-flex items-center justify-center gap-1.5 text-sm font-medium text-white px-4 py-2.5 rounded-full bg-gradient-to-r from-violet-500 via-fuchsia-500 to-cyan-400"
+                className="mt-2 inline-flex items-center justify-center gap-1.5 text-sm font-medium text-white px-4 py-2.5 rounded-full bg-gradient-to-r from-cyan-400 via-teal-400 to-sky-500"
                 data-testid="mobile-resume-btn"
               >
                 Resume <ArrowUpRight className="h-3.5 w-3.5" />
