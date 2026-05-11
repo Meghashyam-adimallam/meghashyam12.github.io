@@ -8,12 +8,14 @@ import { Certifications } from "../components/Certifications";
 import { Education } from "../components/Education";
 import { Contact } from "../components/Contact";
 import { Footer } from "../components/Footer";
+import { AnimatedBackground } from "../components/AnimatedBackground";
 
 export default function Portfolio() {
   return (
-    <div className="relative min-h-screen bg-[#050505] text-white overflow-x-hidden">
+    <div className="relative min-h-screen text-white">
+      <AnimatedBackground />
       <Navbar />
-      <main>
+      <main className="relative">
         <Hero />
         <About />
         <Experience />

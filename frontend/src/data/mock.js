@@ -1,4 +1,4 @@
-// Portfolio content (mock data) — single source of truth for site copy
+// Portfolio content (mock data)
 export const profile = {
   name: "Meghashyam Adimallam",
   shortName: "Meghashyam",
@@ -19,11 +19,11 @@ export const profile = {
       "Python · PyTorch · FastAPI · LangChain · vLLM · TensorRT-LLM · AWS",
   },
   about: [
-    "AI/ML Engineer and Data Science graduate from the University of Alabama at Birmingham, with experience building scalable AI systems across Machine Learning, NLP, Generative AI, and real-time inference engineering.",
+    "AI/ML Engineer and Master's graduate in Data Science from the University of Alabama at Birmingham, building scalable AI systems across Machine Learning, NLP, Generative AI, and real-time inference engineering.",
     "I work on production-ready ML and LLM applications — Retrieval-Augmented Generation systems, NLP automation pipelines, real-time inference APIs, and computer vision services — using Python, PyTorch, FastAPI, LangChain, Hugging Face Transformers, OpenCV, AWS, Docker, and Kubernetes.",
-    "Professionally, I’ve shipped NLP classification systems with BERT and SpaCy, predictive maintenance models with scikit-learn and XGBoost, and optimized LLM inference pipelines with vLLM for high-throughput GPU-backed serving. I enjoy the engineering side: scalability, latency, throughput, and reliability under load.",
+    "Professionally, I've shipped NLP classification systems with BERT and SpaCy, predictive maintenance models with scikit-learn and XGBoost, and optimized LLM inference pipelines with vLLM for high-throughput GPU-backed serving. I enjoy the engineering side: scalability, latency, throughput, and reliability under load.",
     "My focus areas are Generative AI, LLM inference optimization, AI agents, RAG architectures, and MLOps. I care about building efficient, reliable, measurable AI systems — not demos.",
-    "Open to roles in AI/ML Engineering, Generative AI, Applied Machine Learning, and MLOps where I can ship real systems and grow alongside strong engineers and researchers.",
+    "Graduated with a Master's in Data Science from UAB in May 2026 and actively working in AI/ML Engineering — open to roles in Generative AI, Applied Machine Learning, LLM Systems, and MLOps where I can ship real systems and grow alongside strong engineers and researchers.",
   ],
 };
 
@@ -38,16 +38,17 @@ export const navItems = [
 export const experiences = [
   {
     role: "AI/ML Engineer",
-    company: "Independent / Contract",
+    company: "Current",
     location: "Remote",
     period: "May 2025 — Present",
     bullets: [
-      "Built production-grade RAG pipelines using LangChain, OpenAI GPT-4, and vector retrieval for contextual document intelligence.",
-      "Optimized real-time LLM inference with vLLM for efficient, high-throughput GPU-backed serving.",
-      "Developed scalable FastAPI AI services deployed on AWS for production workloads.",
-      "Improved NLP model quality with BERT fine-tuning and inference optimization techniques.",
+      "Built scalable RAG systems using LangChain, OpenAI GPT-4, and vector retrieval pipelines to improve document search and summarization.",
+      "Optimized real-time LLM inference pipelines using vLLM for low-latency, high-throughput AI workloads.",
+      "Developed and deployed FastAPI-based ML/LLM APIs with Docker and AWS ECS for scalable production inference.",
+      "Fine-tuned BERT models using Hugging Face Transformers to improve NLP classification accuracy and inference efficiency.",
     ],
-    stack: ["Python", "PyTorch", "FastAPI", "AWS", "LangChain", "vLLM", "Hugging Face"],
+    stack: ["vLLM", "LLMs", "FastAPI", "LangChain", "AWS", "Docker", "Hugging Face Transformers", "Python", "PyTorch"],
+    accent: "violet",
   },
   {
     role: "Machine Learning Engineer",
@@ -61,6 +62,7 @@ export const experiences = [
       "Deployed ML services on AWS (EC2, Lambda) for scalable real-time inference.",
     ],
     stack: ["Python", "Scikit-learn", "OpenCV", "YOLO", "AWS", "NLP"],
+    accent: "cyan",
   },
   {
     role: "AI/ML Engineer Trainee",
@@ -73,6 +75,7 @@ export const experiences = [
       "Supported model training, deployment, and experiment tracking workflows for production ML systems.",
     ],
     stack: ["Python", "BERT", "SpaCy", "MLflow", "Kubeflow"],
+    accent: "pink",
   },
 ];
 
@@ -81,6 +84,7 @@ export const projects = [
     id: "inference",
     index: "01",
     category: "Systems · Inference",
+    accent: "violet",
     title: "Systems-Level Optimization of LLM Inference on a Single Consumer GPU",
     description:
       "A systems-focused LLM inference pipeline on a single NVIDIA RTX 4060. Async dynamic batching, KV-cache optimization, INT8/FP16 quantization, and a FastAPI serving layer engineered for throughput and latency.",
@@ -107,7 +111,7 @@ export const projects = [
       role: "Sole engineer · 6 weeks",
       year: "2025",
       problem:
-        "Most ‘LLM inference servers’ assume cluster-class GPUs. The goal here was inverted: take a single consumer GPU (RTX 4060, 8 GB VRAM) and make it serve real workloads at production latencies. Naïve serving gave low GPU utilization, head-of-line blocking, and unstable p99 — the same pattern that hurts cost-per-request at any scale.",
+        "Most 'LLM inference servers' assume cluster-class GPUs. The goal here was inverted: take a single consumer GPU (RTX 4060, 8 GB VRAM) and make it serve real workloads at production latencies. Naïve serving gave low GPU utilization, head-of-line blocking, and unstable p99 — the same pattern that hurts cost-per-request at any scale.",
       architecture: [
         { node: "FastAPI", note: "Async request gateway" },
         { node: "Batch Queue", note: "Token-bucket dynamic batching" },
@@ -150,6 +154,7 @@ export const projects = [
     id: "rag",
     index: "02",
     category: "RAG · Multi-Agent",
+    accent: "cyan",
     title: "Multi-Agent Verified RAG System for Hallucination Reduction",
     description:
       "Multi-agent RAG architecture combining hybrid retrieval and verification workflows. BM25 + dense retrieval, NLI verification agent, orchestration layer, and an evaluation backend with automated comparative testing.",
@@ -171,11 +176,11 @@ export const projects = [
       "https://github.com/Meghashyam-adimallam/A-Multi-Agent-Grounded-System-for-Hallucination-Reduction-and-Measurable-LLM-Evaluation",
     caseStudy: {
       tagline:
-        "If a RAG answer can’t be defended by retrieved evidence, it shouldn’t leave the system. Verification as a first-class agent.",
+        "If a RAG answer can't be defended by retrieved evidence, it shouldn't leave the system. Verification as a first-class agent.",
       role: "Sole engineer · 8 weeks",
       year: "2025",
       problem:
-        "Standard RAG hallucinates confidently when retrieval is weak or partially relevant. The goal: a measurable architecture that catches hallucinations *before* they reach the user — and proves it with an evaluation harness, not vibes.",
+        "Standard RAG hallucinates confidently when retrieval is weak or partially relevant. The goal: a measurable architecture that catches hallucinations before they reach the user — and proves it with an evaluation harness, not vibes.",
       architecture: [
         { node: "Query", note: "User question" },
         { node: "Retriever (Hybrid)", note: "BM25 + dense (FAISS)" },
@@ -187,11 +192,11 @@ export const projects = [
       decisions: [
         {
           title: "Hybrid retrieval (BM25 + dense)",
-          body: "Pure dense retrieval misses exact-match clauses; pure BM25 misses semantic neighbors. A weighted fusion (RRF) gave consistently better recall@k on the eval set, which directly raised the verifier’s acceptance rate.",
+          body: "Pure dense retrieval misses exact-match clauses; pure BM25 misses semantic neighbors. A weighted fusion (RRF) gave consistently better recall@k on the eval set, which directly raised the verifier's acceptance rate.",
         },
         {
           title: "NLI as the verification signal",
-          body: "Instead of asking an LLM ‘is this true?’, the verifier runs NLI between each generated claim and the retrieved evidence. Entailment / contradiction / neutral becomes a cheap, deterministic check — the orchestrator can act on it.",
+          body: "Instead of asking an LLM 'is this true?', the verifier runs NLI between each generated claim and the retrieved evidence. Entailment / contradiction / neutral becomes a cheap, deterministic check — the orchestrator can act on it.",
         },
         {
           title: "Agent orchestration over chained prompts",
@@ -205,7 +210,7 @@ export const projects = [
       results: [
         "Hallucination rate on the eval set: 50% → 0% across measured claims",
         "Citation grounding rate: 100% on accepted answers",
-        "Failure mode shifted from ‘confidently wrong’ to ‘politely refused’ — the right tradeoff",
+        "Failure mode shifted from 'confidently wrong' to 'politely refused' — the right tradeoff",
         "Latency overhead: ~280 ms per query from the verifier (acceptable for the safety win)",
       ],
       lessons:
@@ -215,9 +220,79 @@ export const projects = [
     },
   },
   {
-    id: "qa",
+    id: "healthcare-cyber",
     index: "03",
+    category: "ML · Healthcare Cybersecurity",
+    accent: "pink",
+    title: "Ensemble Anomaly Detection for Healthcare Cybersecurity",
+    description:
+      "An ensemble ML system that detects malicious activity in healthcare network telemetry by combining stacking and voting classifiers — engineered to lift recall and crush false positives that plague single-model detectors.",
+    highlights: [
+      "Stacking + voting ensembles",
+      "Feature engineering pipeline",
+      "Cross-validation workflows",
+      "Cybersecurity-focused evaluation",
+    ],
+    metrics: [
+      { label: "Detection", value: "High", caption: "accuracy on eval set" },
+      { label: "False Positives", value: "↓ Reduced", caption: "vs. single model" },
+      { label: "Models", value: "Stack+Vote", caption: "ensemble strategy" },
+      { label: "Pipelines", value: "Scalable", caption: "preprocessing" },
+    ],
+    stack: ["Python", "Scikit-learn", "Pandas", "NumPy", "Machine Learning", "Cybersecurity"],
+    image:
+      "https://static.prod-images.emergentagent.com/jobs/567d72b0-6a32-4256-8c91-8278a4e7aa73/images/b9a67196487b7212018fa24bb8c568d2ade78999fa7893b16d2a95dc82d63851.png",
+    github: "https://github.com/Meghashyam-adimallam/ML_HealthCare_CyberSecurity_Project",
+    caseStudy: {
+      tagline:
+        "Healthcare networks fail loudly when intrusion detection cries wolf. An ensemble that hears the signal — and ignores the noise.",
+      role: "Sole engineer · 5 weeks",
+      year: "2024",
+      problem:
+        "Single-model intrusion detectors are either too aggressive (alert fatigue, ignored warnings) or too quiet (missed attacks). Healthcare systems can't afford either. The goal: a measurably better detector by combining models that fail differently.",
+      architecture: [
+        { node: "Telemetry", note: "Network / system features" },
+        { node: "Preprocess", note: "Cleaning + feature engineering" },
+        { node: "Base Models", note: "Diverse classifiers (RF, GB, LR, SVM)" },
+        { node: "Voting", note: "Soft voting ensemble" },
+        { node: "Stacking", note: "Meta-learner over base models" },
+        { node: "Eval", note: "K-fold CV + cybersecurity metrics" },
+      ],
+      decisions: [
+        {
+          title: "Diverse base learners",
+          body: "Ensembles only win when components fail differently. I picked tree-based (Random Forest, Gradient Boosting), linear (Logistic Regression), and margin-based (SVM) models so their error patterns don't correlate.",
+        },
+        {
+          title: "Stacking over straight averaging",
+          body: "A meta-learner can weight base models per-sample based on the input distribution. On imbalanced cybersecurity data, this consistently beat simple voting in cross-validation.",
+        },
+        {
+          title: "Cybersecurity-aware evaluation",
+          body: "Accuracy is misleading on imbalanced threat data. I optimized for recall on the malicious class while monitoring false-positive rate — the metric pair that matters operationally.",
+        },
+        {
+          title: "Reproducible CV protocol",
+          body: "All numbers come from K-fold cross-validation with the same splits across models, so improvements aren't lucky fold noise.",
+        },
+      ],
+      results: [
+        "Higher detection accuracy than the best single base model",
+        "Materially fewer false positives vs. baseline ensembles",
+        "Robust performance across cross-validation folds (low variance)",
+        "Reusable preprocessing + evaluation harness for future telemetry datasets",
+      ],
+      lessons:
+        "On imbalanced security data, the modeling choices matter less than the evaluation protocol. Once the harness was honest, the right architecture became obvious.",
+      whatNext:
+        "Add a streaming inference layer and integrate with a SIEM so alerts land where defenders already live.",
+    },
+  },
+  {
+    id: "qa",
+    index: "04",
     category: "RAG · Research Tooling",
+    accent: "indigo",
     title: "Research Paper Q&A Bot",
     description:
       "Interactive research assistant that answers contextual questions from uploaded papers. PDF ingestion, semantic retrieval, conversational memory, FAISS vector search, and local LLM inference.",
@@ -242,7 +317,7 @@ export const projects = [
       role: "Sole engineer · 3 weeks",
       year: "2024",
       problem:
-        "Skimming PDFs is slow; ChatGPT doesn’t see your paper. The goal was a focused tool that reads a single paper, holds the context for an entire session, and answers from the paper — not from the LLM’s training data.",
+        "Skimming PDFs is slow; ChatGPT doesn't see your paper. The goal was a focused tool that reads a single paper, holds the context for an entire session, and answers from the paper — not from the LLM's training data.",
       architecture: [
         { node: "PDF Upload", note: "Streamlit drag-drop" },
         { node: "Parser", note: "Chunk + clean text" },
@@ -262,7 +337,7 @@ export const projects = [
         },
         {
           title: "Conversational memory with rolling context",
-          body: "A session-level memory window lets follow-up questions resolve (‘why does that hold?’) without forcing the user to repeat the topic, while keeping the prompt budget tight.",
+          body: "A session-level memory window lets follow-up questions resolve ('why does that hold?') without forcing the user to repeat the topic, while keeping the prompt budget tight.",
         },
         {
           title: "Streamlit for the UI",
@@ -285,6 +360,7 @@ export const projects = [
 export const techStack = [
   {
     category: "AI / LLM Systems",
+    accent: "violet",
     items: [
       "LLMs", "RAG", "LangChain", "LangGraph", "Prompt Engineering",
       "vLLM", "TensorRT-LLM", "Hugging Face", "AI Agents",
@@ -292,6 +368,7 @@ export const techStack = [
   },
   {
     category: "Machine Learning",
+    accent: "cyan",
     items: [
       "PyTorch", "Scikit-learn", "NLP", "Computer Vision",
       "BERT", "YOLO", "Model Optimization",
@@ -299,6 +376,7 @@ export const techStack = [
   },
   {
     category: "Backend & Deployment",
+    accent: "pink",
     items: [
       "FastAPI", "Flask", "Docker", "Kubernetes",
       "REST APIs", "AWS", "GCP", "CI/CD",
@@ -306,6 +384,7 @@ export const techStack = [
   },
   {
     category: "Data & Infrastructure",
+    accent: "indigo",
     items: [
       "Python", "SQL", "Pandas", "NumPy", "Kafka",
       "ETL", "CUDA", "Git",
@@ -314,25 +393,44 @@ export const techStack = [
 ];
 
 export const certifications = [
-  { name: "AWS Certified Cloud Practitioner", issuer: "Amazon Web Services", year: "2024" },
-  { name: "IBM Data Science Professional Certificate", issuer: "IBM", year: "2023" },
-  { name: "IBM AI Engineering Professional Certificate", issuer: "IBM", year: "2023" },
-  { name: "Generative AI with Large Language Models", issuer: "DeepLearning.AI · AWS", year: "2024" },
+  { name: "AWS Certified Cloud Practitioner", issuer: "Amazon Web Services", year: "2024", accent: "cyan" },
+  { name: "IBM Data Science Professional Certificate", issuer: "IBM", year: "2023", accent: "violet" },
+  { name: "IBM AI Engineering Professional Certificate", issuer: "IBM", year: "2023", accent: "pink" },
+  { name: "Generative AI with Large Language Models", issuer: "DeepLearning.AI · AWS", year: "2024", accent: "indigo" },
 ];
 
-export const education = {
-  school: "University of Alabama at Birmingham",
-  degree: "Master of Science in Data Science",
-  gpa: "4.0 / 4.0",
-  period: "Aug 2024 — May 2026",
-  location: "Birmingham, AL",
-  focus: [
-    "Machine Learning & Deep Learning",
-    "Natural Language Processing",
-    "Data Engineering & MLOps",
-    "Applied Statistics & Optimization",
-  ],
-};
+export const education = [
+  {
+    school: "University of Alabama at Birmingham (UAB)",
+    degree: "Master of Science in Data Science",
+    period: "August 2024 — May 2026",
+    location: "Birmingham, Alabama, USA",
+    gpa: "4.0 / 4.0",
+    status: "Graduated",
+    accent: "violet",
+    focus: [
+      "Machine Learning & Deep Learning",
+      "Natural Language Processing",
+      "Data Engineering & MLOps",
+      "Applied Statistics & Optimization",
+    ],
+  },
+  {
+    school: "BV Raju Institute of Technology",
+    degree: "Bachelor of Technology (B.Tech)",
+    specialization: "Computer Science and Business Systems",
+    period: "2020 — 2024",
+    location: "India",
+    status: "Graduated",
+    accent: "cyan",
+    focus: [
+      "Computer Science Fundamentals",
+      "Business Systems & Analytics",
+      "Software Engineering",
+      "Data Structures & Algorithms",
+    ],
+  },
+];
 
 export const tickerWords = [
   "RAG", "vLLM", "TensorRT-LLM", "LangGraph", "FastAPI",
@@ -340,3 +438,11 @@ export const tickerWords = [
   "BM25", "FAISS", "Embeddings", "Agents", "MLOps",
   "Kubernetes", "AWS", "Hugging Face", "BERT", "Quantization",
 ];
+
+// Accent color tokens used across UI for per-card theming
+export const accentTokens = {
+  violet:   { text: "text-violet-300",   ring: "from-violet-500/40 via-fuchsia-400/30 to-indigo-500/40",   blob: "bg-violet-500/30",   chip: "text-violet-200 border-violet-400/30 bg-violet-500/10",   glow: "shadow-[0_0_40px_-10px_rgba(168,85,247,0.6)]" },
+  cyan:     { text: "text-cyan-300",     ring: "from-cyan-400/40 via-sky-400/30 to-blue-500/40",          blob: "bg-cyan-400/30",     chip: "text-cyan-200 border-cyan-400/30 bg-cyan-500/10",       glow: "shadow-[0_0_40px_-10px_rgba(34,211,238,0.6)]" },
+  pink:     { text: "text-pink-300",     ring: "from-pink-500/40 via-fuchsia-500/30 to-purple-500/40",    blob: "bg-pink-500/30",     chip: "text-pink-200 border-pink-400/30 bg-pink-500/10",       glow: "shadow-[0_0_40px_-10px_rgba(236,72,153,0.6)]" },
+  indigo:   { text: "text-indigo-300",   ring: "from-indigo-500/40 via-blue-500/30 to-cyan-400/40",       blob: "bg-indigo-500/30",   chip: "text-indigo-200 border-indigo-400/30 bg-indigo-500/10", glow: "shadow-[0_0_40px_-10px_rgba(99,102,241,0.6)]" },
+};
