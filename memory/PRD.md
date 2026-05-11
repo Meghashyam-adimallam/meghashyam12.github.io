@@ -35,6 +35,18 @@ Build a modern, premium, production-grade AI/ML Engineer portfolio website posit
 - **Adaptive metrics grid**: 4-col when ≥4 metrics, 3-col when 3 metrics (qa project).
 - **Testing:** 13/13 backend pytest + frontend e2e — 100%/100% pass on iteration 2.
 
+### Iteration 3 (May 11, 2026) — Visual Redesign + Content Corrections
+- **Colorful glassmorphism redesign**: Deep navy (#07061A) backdrop with animated mesh-gradient blobs (violet/cyan/pink/indigo) drifting via CSS keyframes. Glassmorphism cards with gradient borders, gradient text headings (aurora gradient: violet → indigo → cyan → fuchsia), glowing CTA buttons, soft neon glow shadows.
+- **Per-card accent system**: New `accentTokens` map (violet/cyan/pink/indigo) in `mock.js`. Each experience, project, tech-stack category, certification, and education card gets a coherent color theme — text, gradient ring, blob, chip, and glow tokens.
+- **New `AnimatedBackground` component**: Fixed-position layer of 5 colorful blurred blobs + grid overlay + noise texture. Rendered behind Portfolio + ProjectDetail.
+- **Content fixes**:
+  - Experience #1 company is now `Current` (was "Independent / Contract"). Description matches user copy verbatim.
+  - About paragraph #5 now reads "Graduated with a Master's in Data Science from UAB in May 2026" (was "currently pursuing").
+  - Education is now an array of two entries — UAB MS (GPA 4.0, Graduated) + BV Raju Institute B.Tech CSE+Business Systems (Graduated). Both render as side-by-side glassmorphism cards.
+- **New project + case study**: `Ensemble Anomaly Detection for Healthcare Cybersecurity` at `/projects/healthcare-cyber` with full case study (problem, architecture, decisions, results, lessons, what's next). Links to https://github.com/Meghashyam-adimallam/ML_HealthCare_CyberSecurity_Project.
+- **OG image refreshed** to match the new colorful aesthetic.
+- **Testing**: 13/13 backend pytest + full frontend e2e — 100%/100% pass. All testids preserved; new ones for the additional project + 2-entry education.
+
 ## Files
 - `/app/frontend/src/data/mock.js` — all content
 - `/app/frontend/src/pages/Portfolio.jsx` — page composition
