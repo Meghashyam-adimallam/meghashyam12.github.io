@@ -12,8 +12,7 @@ export const profile = {
   github: "https://github.com/Meghashyam-adimallam",
   website: "https://meghashyamadimallam.com/",
   resumeUrl: "/Meghashyam_Resume.pdf",
-  photoUrl:
-    "https://customer-assets.emergentagent.com/job_567d72b0-6a32-4256-8c91-8278a4e7aa73/artifacts/u0k7l5w0_Suit_Photo.jpeg",
+  photoUrl: "/profile-photo.jpg",
   hero: {
     intro:
       "AI/ML Engineer with 3+ years of experience building scalable AI systems focused on LLM inference, Retrieval-Augmented Generation, multi-agent workflows, and real-time ML deployment.",
